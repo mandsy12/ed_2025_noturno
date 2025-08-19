@@ -1,2 +1,4 @@
 Olá mundo!
 Testando git
+
+Alteração realizada por outro programador.
